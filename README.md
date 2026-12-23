@@ -1,4 +1,6 @@
 # LaboThapPy: A Thermodynamic Modelling Library
+[![Python](https://img.shields.io/badge/python-3-blue?logo=python&logoColor=white)](https://www.python.org/)
+[![Documentation Status](https://readthedocs.org/projects/labothappy/badge/?version=latest)](https://labothappy.readthedocs.io)
 
 **LaboThapPy** is an open-source Python library that consolidates a wide range of thermodynamic models developed over years of research at the University of Liège. Its primary purpose is to provide a standardized framework for detailed thermodynamic system and component modeling.
 
